@@ -1,1 +1,22 @@
-
+# GitHub release feeds for tools worth monitoring. One feed per line.
+https://github.com/Pennyw0rth/NetExec/releases.atom
+https://github.com/fortra/impacket/releases.atom
+https://github.com/ly4k/Certipy/releases.atom
+https://github.com/SpecterOps/BloodHound/releases.atom
+https://github.com/SpecterOps/SharpHound/releases.atom
+https://github.com/CravateRouge/bloodyAD/releases.atom
+https://github.com/dirkjanm/ROADtools/releases.atom
+https://github.com/p0dalirius/Coercer/releases.atom
+https://github.com/GhostPack/Rubeus/releases.atom
+https://github.com/SnaffCon/Snaffler/releases.atom
+https://github.com/its-a-feature/Mythic/releases.atom
+https://github.com/BishopFox/sliver/releases.atom
+https://github.com/blacklanternsecurity/bbot/releases.atom
+https://github.com/projectdiscovery/nuclei/releases.atom
+https://github.com/projectdiscovery/nuclei-templates/releases.atom
+https://github.com/PortSwigger/turbo-intruder/releases.atom
+https://github.com/mandiant/flare-vm/releases.atom
+https://github.com/mandiant/commando-vm/releases.atom
+https://github.com/NVIDIA/garak/releases.atom
+https://github.com/Azure/PyRIT/releases.atom
+https://github.com/promptfoo/promptfoo/releases.atom
