@@ -2,19 +2,20 @@
 https://www.reddit.com/user/xalten/m/offsec/
 
 # Core subreddits
+# Closely aligned with hands-on offensive security and practitioner research.
 r/netsec
 r/redteamsec
 r/ExploitDev
 r/ReverseEngineering
 r/websecurity
-r/securityCTF
-r/blackhat
-r/Malware
 
 # Secondary discovery
-# Useful signal, but more mixed discussion/learning/news content than the core tier.
+# Useful signal, but more mixed discussion, learning, CTF, malware, or news content.
 r/Pentesting
 r/bugbounty
+r/Malware
 r/MalwareAnalysis
 r/pwnhub
+r/securityCTF
 r/LiveOverflow
+r/blackhat
