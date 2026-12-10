@@ -32,6 +32,21 @@ GitHub Atom release feeds for offensive-security tools and projects worth monito
 
 Routine maintenance releases are normally ignored by the weekly brief. Releases are surfaced when they add meaningful capability, change testing methodology, fix consequential compatibility problems, or otherwise deserve practitioner attention.
 
+### `reddit.txt`
+
+The maintained Reddit discovery pool and the aggregate OffSec multireddit used for weekly signal collection.
+
+The file is split into two tiers:
+
+- **Core subreddits** are closely aligned with hands-on offensive security, exploit development, web exploitation, red teaming, reversing, and practitioner research.
+- **Secondary discovery** communities can surface valuable material but contain more learning, career, general discussion, or aggregated news content.
+
+Reddit is treated as a lead-generation source. Items surfaced there should be traced to the underlying research, repository, advisory, or primary source before being promoted into the weekly brief.
+
+The current aggregate feed is:
+
+https://www.reddit.com/user/xalten/m/offsec/
+
 ## Curation principles
 
 1. Prefer original research over aggregation.
@@ -40,6 +55,7 @@ Routine maintenance releases are normally ignored by the weekly brief. Releases 
 4. Demote or archive sources that are abandoned, consistently low-signal, or no longer relevant to hands-on testing.
 5. Treat social feeds and aggregators as discovery mechanisms, not unquestioned authorities.
 6. Preserve provenance when replacing or retiring inherited sources.
+7. Keep the Reddit core tier intentionally narrow; use secondary communities for discovery without treating their full output as equally high-signal.
 
 ## Maintenance
 
@@ -52,5 +68,6 @@ The source pool is reviewed periodically for:
 - new offensive-security tools
 - emerging AI/LLM attack research
 - gaps in Active Directory, web, cloud, and adversary-tradecraft coverage
+- Reddit communities that have become inactive, overly noisy, or materially more useful
 
 The active lists are deliberately conservative. The much larger historical Bad Sector Labs list is used as a reservoir for future promotion rather than being discarded simply because a source is old.
