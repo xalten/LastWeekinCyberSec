@@ -1,0 +1,12 @@
+# Feed
+https://www.reddit.com/user/xalten/m/offsec/
+
+# Subreddits
+r/netsec
+r/redteamsec
+r/ExploitDev
+r/ReverseEngineering
+r/websecurity
+r/securityCTF
+r/blackhat
+r/Malware
