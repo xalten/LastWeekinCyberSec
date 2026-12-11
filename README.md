@@ -47,6 +47,14 @@ The current aggregate feed is:
 
 https://www.reddit.com/user/xalten/m/offsec/
 
+### `mastodon.txt`
+
+The maintained Mastodon/Fediverse discovery roster for offensive-security researchers, tool authors, and projects.
+
+Mastodon is used as a real-time discovery channel rather than an authority. Accounts may live on any federated instance; the full `@user@instance` address is stored so the roster remains portable and auditable.
+
+The list is intentionally selective. Historical Mastodon security lists are useful for discovery, but accounts are added only when they remain relevant to hands-on offensive security. Dormant accounts should be removed or demoted during source reviews rather than retained solely because the person or organization is well known.
+
 ## Curation principles
 
 1. Prefer original research over aggregation.
@@ -69,5 +77,6 @@ The source pool is reviewed periodically for:
 - emerging AI/LLM attack research
 - gaps in Active Directory, web, cloud, and adversary-tradecraft coverage
 - Reddit communities that have become inactive, overly noisy, or materially more useful
+- Mastodon accounts that have gone dormant, moved instances, or become materially more/less relevant
 
 The active lists are deliberately conservative. The much larger historical Bad Sector Labs list is used as a reservoir for future promotion rather than being discarded simply because a source is old.
