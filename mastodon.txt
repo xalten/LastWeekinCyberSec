@@ -1,2 +1,35 @@
-# 
+# Mastodon discovery sources
+# Add these accounts to the OffSec Mastodon list. Keep this file as the canonical,
+# auditable membership list even if the Mastodon list itself changes.
 
+# Active Directory / internal / red team
+@podalirius@infosec.exchange
+@r00t0v3rr1d3@infosec.exchange
+@nerdpr0f@infosec.exchange
+
+# Web / AppSec / bug bounty
+@zaproxy@infosec.exchange
+@psiinon@infosec.exchange
+@Jhaddix@infosec.exchange
+@Xnl_h4ck3r@infosec.exchange
+@vanderaj@infosec.exchange
+
+# Recon / attack surface / offensive tooling
+@ivre@infosec.exchange
+@caffix@infosec.exchange
+@epi@infosec.exchange
+@metasploit@infosec.exchange
+@evilsocket@automa.sh
+
+# Exploit development / fuzzing / security research
+@robertswiecki@infosec.exchange
+
+# Cloud / AppSec / broader practitioner research
+@kozmic@infosec.exchange
+
+# Discovery source used to seed and periodically review this list:
+# https://github.com/cipher387/OSINT-and-Cybersecurity-accounts-in-Mastodon
+#
+# Do not bulk-import that repository. It is heavily OSINT-oriented and was last
+# materially updated in 2023; accounts should be promoted here based on current
+# relevance and activity.
