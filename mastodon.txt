@@ -1,6 +1,8 @@
 # Mastodon discovery sources
-# Add these accounts to the OffSec Mastodon list. Keep this file as the canonical,
-# auditable membership list even if the Mastodon list itself changes.
+# Canonical, auditable membership list for the OffSec Mastodon feed.
+
+# Feed
+https://infosec.exchange/lists/10367
 
 # Active Directory / internal / red team
 @podalirius@infosec.exchange
@@ -26,6 +28,17 @@
 
 # Cloud / AppSec / broader practitioner research
 @kozmic@infosec.exchange
+
+# User-curated additions
+# Added from the live Mastodon feed. Retain unless future source reviews show
+# prolonged inactivity or consistently low relevance to the OffSec brief.
+@offseq@infosec.exchange
+@vuldb@infosec.exchange
+@GossiTheDog@cyberplace.social
+@malwaretech@infosec.exchange
+@DarkOperator@infosec.exchange
+@webbreacher@infosec.exchange
+@ActoTiger@infosec.exchange
 
 # Discovery source used to seed and periodically review this list:
 # https://github.com/cipher387/OSINT-and-Cybersecurity-accounts-in-Mastodon
