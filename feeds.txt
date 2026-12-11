@@ -1,4 +1,5 @@
 # Feed
+https://infosec.exchange/lists/10367
 
 # Following
 @offseq@infosec.exchange
