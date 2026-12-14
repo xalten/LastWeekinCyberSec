@@ -80,3 +80,20 @@ The source pool is reviewed periodically for:
 - Mastodon accounts that have gone dormant, moved instances, or become materially more/less relevant
 
 The active lists are deliberately conservative. The much larger historical Bad Sector Labs list is used as a reservoir for future promotion rather than being discarded simply because a source is old.
+
+
+## Access and ingestion notes
+
+### Reddit
+
+The aggregate OffSec multireddit is convenient for human browsing, but automation should not depend on that page being publicly retrievable.
+
+Reddit ended RSS feed support on November 13, 2026. The durable automation input is therefore the list of constituent subreddits in `reddit.txt`. Weekly research should inspect those communities individually and follow promising submissions to their original sources.
+
+### Mastodon / Fediverse
+
+Mastodon list timelines are account-specific and may require authentication. Failure to load the aggregate list URL is **not** considered a source-coverage failure.
+
+Mastodon accounts and tag pages expose public syndication feeds. The durable automation input is the list of full `@user@instance` handles in `mastodon.txt`. Weekly research should inspect those accounts individually using public account pages or syndication feeds where available, with exact-handle web search as fallback.
+
+This is intentionally different from X/Twitter: the account roster remains portable across the Fediverse and public account feeds do not require a paid X-style API subscription.
