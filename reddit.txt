@@ -1,4 +1,6 @@
 # Feed
+# Human browsing convenience. Automation should fall back to the constituent subreddits below.
+# Reddit RSS support ended November 13, 2026; do not depend on RSS ingestion.
 https://www.reddit.com/user/xalten/m/offsec/
 
 # Core subreddits
