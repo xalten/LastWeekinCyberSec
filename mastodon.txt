@@ -2,6 +2,9 @@
 # Canonical, auditable membership list for the OffSec Mastodon feed.
 
 # Feed
+# Human browsing convenience. The list timeline may require authentication.
+# Automation should inspect the individual account handles below via public profile/RSS
+# where available, with exact-handle search as fallback.
 https://infosec.exchange/lists/10367
 
 # Active Directory / internal / red team
